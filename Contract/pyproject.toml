@@ -1,0 +1,19 @@
+# You do not need to install this to work in the repo -- `python blackbox.py` and the
+# bridge both put it on the import path. It's packaged so you can build a black box in
+# a separate repo and still `pip install -e path/to/Contract`.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blackbox-contract"
+version = "2.0.0"
+description = "The shared contract every black box implements. Standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["blackbox_contract"]

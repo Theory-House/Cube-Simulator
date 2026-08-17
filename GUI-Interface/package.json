@@ -1,0 +1,20 @@
+{
+  "name": "@blackbox/gui",
+  "version": "0.2.0",
+  "description": "React dashboard: one tab per black box, talking to the Python bridge.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

@@ -1,0 +1,85 @@
+/*
+ * Every class is prefixed with the box slug, and every colour is a `--bb-*` token
+ * from the dashboard. Do both and your panel will look at home in light and dark
+ * without you thinking about it.
+ */
+
+.template-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 60rem;
+}
+
+.template-panel__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 14rem;
+}
+
+.template-panel__field span {
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--bb-text-muted);
+}
+
+.template-panel__field input {
+  padding: 0.5rem 0.6rem;
+  font: inherit;
+  color: var(--bb-text);
+  background: var(--bb-surface-sunken);
+  border: 1px solid var(--bb-border);
+  border-radius: 6px;
+}
+
+.template-panel__error {
+  margin: 0;
+  color: var(--bb-danger);
+}
+
+.template-panel__stats {
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+}
+
+.template-panel__stats dt {
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--bb-text-muted);
+}
+
+.template-panel__stats dd {
+  margin: 0.15rem 0 0;
+  font-size: 1.6rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.template-panel__chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 10rem;
+  padding: 0.5rem;
+  background: var(--bb-surface-sunken);
+  border: 1px solid var(--bb-border);
+  border-radius: 8px;
+}
+
+.template-panel__chart span {
+  flex: 1;
+  min-width: 2px;
+  background: var(--bb-accent);
+  border-radius: 1px 1px 0 0;
+}
+
+.template-panel__sequence {
+  margin: 0;
+  font-family: var(--bb-font-mono);
+  font-size: 0.8rem;
+  color: var(--bb-text-muted);
+  overflow-wrap: anywhere;
+}

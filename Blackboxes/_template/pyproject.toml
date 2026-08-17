@@ -1,0 +1,20 @@
+# Rename `template_box` to your own package name throughout, and set `name` to
+# `blackbox-<your-slug>`. Package names are shared across the repo -- the front ends
+# put every box directory on the import path -- so pick something nobody else will.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blackbox-template"
+version = "0.1.0"
+description = "Copy me. A minimal black box with a core, actions and an optional panel."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "your-github-handle" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["template_box"]

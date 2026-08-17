@@ -1,0 +1,20 @@
+{
+  "name": "cube-simulator",
+  "version": "0.2.0",
+  "description": "n Python black boxes, one CLI and one React dashboard.",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "GUI-Interface"
+  ],
+  "scripts": {
+    "gui": "npm run dev --workspace @blackbox/gui",
+    "build": "npm run build --workspace @blackbox/gui",
+    "cli": "python blackbox.py",
+    "test": "python blackbox.py test"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "license": "MIT"
+}
