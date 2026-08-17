@@ -282,6 +282,7 @@ Claim a row when you start. Editing this table is the whole onboarding process.
 | Who | Handle | Branch | Black box | State |
 | --- | --- | --- | --- | --- |
 | Fadel | `@fadel` | `fadel` | [`rubiks-cube-simulator`](Blackboxes/rubiks-cube-simulator) | 🟢 works, custom panel |
+| Fadel | `@fadel` | `fadel` | [`rubiks-state-graph`](Blackboxes/rubiks-state-graph) | 🟢 works, custom panel |
 | — | — | — | [`graph-simulator`](Blackboxes/graph-simulator) | 🟡 stub, **up for grabs** |
 | you? | | | `cube-solver` | ⚪ nobody's started |
 | you? | | | `cube-renderer` (3D) | ⚪ nobody's started |
